@@ -10,9 +10,6 @@ dist-ssr/
 .env.local
 .env.*.local
 
-# Claude Code
-.claude/
-
 # Project files (not for repo)
 favicon.png
 fullstack-skill-test.md
