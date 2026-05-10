@@ -67,25 +67,31 @@ Complete employee directory with search, department filtering, and quick actions
 
 ![Manajemen Karyawan](screenshot/Manajemen%20Karyawan.png)
 
-### 6. Leave Request & Approval
+### 6. Attendance Monitoring
+
+Comprehensive attendance records with date, department, and status filtering, photo preview, and CSV export.
+
+![Monitor Absensi](screenshot/Monitor%20Absensi.png)
+
+### 7. Leave Request & Approval
 
 Leave request workflow showing submission form and admin approval/rejection interface.
 
 ![Pengajuan & Approval Cuti](screenshot/Pengajuan%20%26%20Approval%20Cuti.png)
 
-### 7. Leave Request Detail
+### 8. Leave Request Detail
 
 Detailed view of leave requests with employee information, date range, and approval status.
 
 ![Detail Pengajuan Cuti](screenshot/Detail%20Pengajuan%20Cuti.png)
 
-### 8. Employee Profile
+### 9. Employee Profile
 
 Employee profile page displaying personal details, contact information, and employment data.
 
 ![Profil Employee](screenshot/Profil%20Employee.png)
 
-### 9. Responsive Mobile View
+### 10. Responsive Mobile View
 
 Mobile-optimized interface showing login page and employee dashboard on smaller screens.
 

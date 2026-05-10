@@ -288,7 +288,6 @@ export default function AttendanceMonitorPage() {
                 <th className="px-6 py-4">Foto Masuk</th>
                 <th className="px-6 py-4">Foto Pulang</th>
                 <th className="px-6 py-4">Catatan</th>
-                <th className="px-6 py-4">Aksi</th>
               </tr>
             }
             renderTableRow={(a) => {
@@ -338,28 +337,6 @@ export default function AttendanceMonitorPage() {
                     )}
                   </td>
                   <td className="max-w-[150px] truncate px-6 py-4 text-slate-600">{a.notes || '-'}</td>
-                  <td className="px-6 py-4">
-                    <div className="flex items-center gap-1">
-                      <button
-                        type="button"
-                        onClick={() => openEditModal(a)}
-                        className="rounded-xl p-2 text-slate-600 transition-colors hover:bg-brand-primary/10 hover:text-brand-600"
-                        aria-label={`Edit absensi ${a.employee?.fullName || ''}`}
-                        title="Koreksi data"
-                      >
-                        <AppIcon name="edit" className="h-5 w-5" />
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setDeleteModal(a)}
-                        className="rounded-xl p-2 text-slate-600 transition-colors hover:bg-rose-50 hover:text-rose-700"
-                        aria-label={`Hapus absensi ${a.employee?.fullName || ''}`}
-                        title="Hapus data"
-                      >
-                        <AppIcon name="delete" className="h-5 w-5" />
-                      </button>
-                    </div>
-                  </td>
                 </tr>
               );
             }}
@@ -430,22 +407,6 @@ export default function AttendanceMonitorPage() {
                   <div className="flex items-center justify-between gap-3 rounded-xl bg-surface-50 p-3">
                     <p className="min-w-0 truncate text-sm text-slate-600">{a.notes || 'Tidak ada catatan'}</p>
                   </div>
-                  <button
-                    type="button"
-                    onClick={() => openEditModal(a)}
-                    className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50"
-                  >
-                    <AppIcon name="edit" className="h-4 w-4" />
-                    Koreksi
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setDeleteModal(a)}
-                    className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-rose-200 px-3 py-2 text-sm font-semibold text-rose-700 transition-colors hover:bg-rose-50"
-                  >
-                    <AppIcon name="delete" className="h-4 w-4" />
-                    Hapus
-                  </button>
                 </article>
               );
             }}
