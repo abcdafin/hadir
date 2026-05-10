@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+
+# Environment
+*.env
+.env.local
+.env.*.local
+
+# Claude Code
+.claude/
+
+# Project files (not for repo)
+favicon.png
+fullstack-skill-test.md
+plan.md
+logo hadir.png
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Prisma
+/generated/prisma
+
+# Uploads (user-generated files)
+backend/uploads/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS
+Thumbs.db
